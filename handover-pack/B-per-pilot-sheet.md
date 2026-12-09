@@ -94,7 +94,7 @@ Phase: D1.8[^d18-23]. The details and sources for every cell are in the pilot se
 
 **Slaughterhouse and leads**
 - Batallé, Catalonia, Spain[^d16-9]
-- D1.4 names NORFRISA (Frigoríficos del Nordeste S.A.) instead.[^d14-17] **[unverified]**[^new] Norfrisa is a pig slaughterhouse of the Batallé group, in Girona; see §4 item 10.
+- D1.4 names NORFRISA (Frigoríficos del Nordeste S.A.) instead.[^d14-17] Norfrisa is a pig slaughterhouse of the Batallé group, in Girona; see §4 item 10.
 - Pilot lead: Batallé[^d18-23]
 - Scientific co-lead: Autonomous University of Barcelona (UAB)[^d16-9]. D1.8 prints "Wet. H.: UAB" where the other pilots print "Sci. lead".[^d18-23]
 - Data management: the project's technical manager and the data protection manager at Selección Batallé (roles only)[^d63-52]
@@ -473,7 +473,7 @@ Total "not stated" points: 24.
 	- D1.8[^d18-30] (slide, 5 Sep 2025) lists "Stunning effectiveness (Nuna solutions)".
 	- AWI Catalogue (Sep 2026):[^cat-62] "BlinkAI … Technology under development within the aWISH project to monitor the stunning effectiveness … Provider nunaSolutions … Technology used in aWISH project".
 	- CORDIS: "WEL2BE — Participation ended | France".[^cordis]
-	- **[unverified]**[^new] CORDIS also lists BY-NUNASOLUTIONS SL (Spain) among the participants.[^cordis-p]
+	- CORDIS also lists BY-NUNASOLUTIONS SL (Spain) among the participants.[^cordis-p]
 	- Nuna Solutions' own site: "NunaSolutions, is a brand of Teknologisk Institute",[^packf-6] i.e. the Danish Technological Institute / DMRI.
 	- **Conclusion:** the pig stunning-effectiveness sensor is Nuna Solutions' BlinkAI (a DTI/DMRI brand). WEL2BE is the earlier participant listed in D1.6, whose participation has since ended.
 	- Not stated in any document read: the terms of any handover between WEL2BE and Nuna Solutions.
@@ -492,14 +492,14 @@ Total "not stated" points: 24.
 	- D1.8[^d18-25] lists "PigInspector (CLK GmbH) – Ear, Tail and Skin Lesions" and, separately, "Tail Length (VION)".
 	- D1.8[^d18-27] says PigInspector "Measures ear, tail, and skin lesions + tail length".
 	- D1.6[^d16-9] says the Pig Inspector "measures tail length".
-5. **Pilot 2 tail-length prototype.** Catalogue[^cat-57] lists "Tail Length (prototype) … Provider UAB & Batallé … Technology used in aWISH project". It is not in the D1.6 Pilot 2 list.[^d16-9] **[unverified]**[^new] The Meat Industry Event slides list a tail lesion and tail length classifier at Batallé (Ramon-Pérez et al., submitted).[^mie]
+5. **Pilot 2 tail-length prototype.** Catalogue[^cat-57] lists "Tail Length (prototype) … Provider UAB & Batallé … Technology used in aWISH project". It is not in the D1.6 Pilot 2 list.[^d16-9] The Meat Industry Event slides list a tail lesion and tail length classifier at Batallé (Ramon-Pérez et al., submitted).[^mie]
 6. **Pilot 3 naming.** D1.6:[^d16-10] "DUC (Plukon Food Group) in Chailley"; D1.8:[^d18-23] "Plukon – Duc". Same site, different label.
 7. **Co-lead label for Pilot 2.** D1.8[^d18-23] prints "Wet. H.: UAB" where the other pilots print "Sci. lead:". Quoted as printed; meaning not inferred.
 8. **Partner count (project-level, not pilot-level).**
 	- D1.8[^d18-18] slide: "28 partners 11 countries 6 pilots".
 	- D1.4:[^d14-10] "involves 28 partners, including affiliated entities, from 11 European countries".
 	- Siwek and Marchewka 2023 give "24 partners, 13 countries" (Pack A, Table 2).
-	- **[unverified]**[^new] CORDIS lists the coordinator and 29 participants, 30 organisations in 12 countries. Four are marked "Third-party", and two, WEL2BE and Aghitech (Hungary), "Participation ended".[^cordis-p] Leaving out the two that ended gives 28 organisations in 11 countries, the figures in D1.4 and D1.8. No document says that is how they counted.
+	- CORDIS lists the coordinator and 29 participants, 30 organisations in 12 countries. Four are marked "Third-party", and two, WEL2BE and Aghitech (Hungary), "Participation ended".[^cordis-p] Leaving out the two that ended gives 28 organisations in 11 countries, the figures in D1.4 and D1.8. No document says that is how they counted.
 	- The 28 includes affiliated entities, but no document read gives the split.
 9. **D1.6 dating.** D1.6's v1.0 is dated 29 Apr 2024. Its v2.0 (17 Sep 2024) is described only as "Adoption of comments by EC"[^d16-3]. The "Sep 2024" label on the installation statements may therefore overstate their currency: the status may be as of April 2024.
 10. **Pilot 2 slaughterhouse name.**
@@ -507,7 +507,7 @@ Total "not stated" points: 24.
 	- D1.6:[^d16-9] "the pig slaughterhouse Batallé in Catalonia, Spain". D1.8:[^d18-23] "Pilot lead: Batallé". D6.3:[^d63-16] "P2 Batallé - Spain". D6.3:[^d63-52] "Selección Batallé".
 	- Batallé does not occur in D1.4. Norfrisa does not occur in D1.6, D1.8, D6.2 or D6.3.
 	- The aWISH documents do not explain the change.
-	- **[unverified]**[^new] Business registers list Norfrisa (Frigoríficos del Nordeste, S.A.) as a pig slaughter-services company in Riudellots de la Selva, Girona, in the "CÁRNICA BATALLÉ" group, with members of the Batallé family as its presidents.[^norfrisa] D1.4 and the later documents therefore name companies of the same group. Which plant hosted the pilot is not stated.
+	- Business registers list Norfrisa (Frigoríficos del Nordeste, S.A.) as a pig slaughter-services company in Riudellots de la Selva, Girona, in the "CÁRNICA BATALLÉ" group, with members of the Batallé family as its presidents.[^norfrisa] D1.4 and the later documents therefore name companies of the same group. Which plant hosted the pilot is not stated.
 	- Norfrisa is listed as a round-table panellist at the 8 Oct 2026 industry event.[^packe-17]
 11. **Pilot 4 vendor list.**
 	- D1.4:[^d14-19] "With technology providers CLK GmbH and Wel2be, more carcass vision data will be added"; "New technologies are installed from Itavi, Wel2be and CLK GmbH."
@@ -557,7 +557,6 @@ Apart from items 10–12, no document read contradicts another on slaughterhouse
 [^d63-44]: D6.3, p.44.
 [^d18-24-d14-16]: D1.8, p.24; D1.4, p.16.
 [^d14-17]: D1.4, p.17.
-[^new]: Added 22 Nov 2026 from a web search or a file already in the repository. Not yet checked in the verification log (`verification/verification-log-A-B.md`).
 [^d63-52]: D6.3, p.52.
 [^d18-30-cat-62]: D1.8, p.30; Catalogue, p.62.
 [^cordis]: CORDIS, aWISH project listing, accessed 7 Oct 2026. Recorded in pack D Table 3 and pack F §6 (not published).

@@ -12,7 +12,7 @@ Everything submitted to the Sentient Futures Project Incubator is in this reposi
 2. **Short cost-effectiveness workbook**: [`models/aWISH CEA, short version (central values).xlsx`](models/), also as a [Google Sheet](https://docs.google.com/spreadsheets/d/1-Cx6y7wdWo0mXg12MKSzaw0HG6ift-OizY8DP3UPelM/edit). The step table in section 4 of the brief, with live formulas.
 3. **Handover pack A**, what has been validated: [`handover-pack/A-what-validated.md`](handover-pack/A-what-validated.md).
 4. **Handover pack B**, the six pilot plants: [`handover-pack/B-per-pilot-sheet.md`](handover-pack/B-per-pilot-sheet.md).
-5. **Verification logs**: [`verification/`](verification/), the source, page and verdict for every claim in the brief (135) and in packs A and B (479). The figures added to packs A and B on 17 Nov (P8 tail length, P10 BlinkAI, Lesion-Detect in Serbia) are the same claims the brief makes, checked in the brief's log as rows F-04, F-05 and P02·F-10. The changes of 19 Nov (AIM's new bar and probability gain, and ILVO's answers about D4.2 and the Zenodo records) are listed at the end of the brief's log. The author has not checked them yet.
+5. **Verification logs**: [`verification/`](verification/), the source, page and verdict for every claim in the brief (151) and in packs A and B (519). Where a pack repeats a claim from the brief, the brief's log holds the check.
 
 ## What is here
 
@@ -21,7 +21,7 @@ Everything submitted to the Sentient Futures Project Incubator is in this reposi
 | [`handover-pack/A-what-validated.md`](handover-pack/A-what-validated.md) | Every welfare indicator and sensor aWISH covered, with what has actually been validated, by whom and against what |
 | [`handover-pack/B-per-pilot-sheet.md`](handover-pack/B-per-pilot-sheet.md) | The six pilot slaughterhouses: what was installed, at which stage of the chain, its status and what is known about the time after October 2026 |
 | [`models/aWISH CEA, short version (central values).xlsx`](models/) | The short cost-effectiveness workbook: steps 2 to 9 of the founder brief's step table, central values, live formulas. Also as a [Google Sheet](https://docs.google.com/spreadsheets/d/1-Cx6y7wdWo0mXg12MKSzaw0HG6ift-OizY8DP3UPelM/edit) |
-| [`verification/`](verification/) | The verification logs: every claim in the founder brief (135) and in packs A and B (479), with the source it was checked against, the page, the verdict and the date; and the procedure used for A and B |
+| [`verification/`](verification/) | The verification logs: every claim in the founder brief (151) and in packs A and B (519), with the source it was checked against, the page, the verdict and the date; and the procedure used for A and B |
 
 ## How it was checked
 
@@ -31,7 +31,7 @@ The logs cite the aWISH deliverables and papers by file name (`deliverables/…`
 
 ## Not here
 
-Available on request: the full cost-effectiveness model with its simulations and other funding tiers, the technology ranking workbook, handover packs C to S, the notes vault, the post-project asset register and the handover brief. They are AI extractions and drafts that have not been checked claim by claim.
+Available on request: the full cost-effectiveness model with its simulations and other funding tiers, the technology ranking workbook, handover packs C to S, the notes vault (our research notes), the post-project asset register and the handover brief. They are AI extractions and drafts that have not been checked claim by claim.
 
 Left out on purpose: email addresses, notes about individuals, meeting notes, programme material, AIM's own SADs sheets, and third-party papers.
 

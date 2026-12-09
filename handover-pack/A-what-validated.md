@@ -39,7 +39,6 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 - **Page numbers** are PDF page numbers, and may be off by one or two. 
 - **Quotes** are verbatim from the source.
 - **"Not stated"** means the named sources were searched and say nothing on the point. The footnote says which pages were checked.
-- **[unverified]** marks text that is not yet in the verification log.[^new]
 - **The following D2.1 scores** are the deliverable's authors' estimates and "should therefore be treated with caution".[^d21-15]
 	- Indicator validity: 0 to 2, "a three-point scale" for whether the indicator relates to welfare.
 	  - Measurement validity: 
@@ -85,7 +84,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 | P13 | Activity level / posture | Antemortem per Cat.; On-farm | Pre-aWISH or vendor figures only |
 | P14 | Stress vocalisations | Antemortem: unloading & lairage | Pre-aWISH or vendor figures only |
 | P15 | Handling management (human–animal interaction) | Antemortem: unloading | None reported |
-| P16 | Tear staining | Postmortem (slaughter line) | aWISH, not peer-reviewed **[unverified]** |
+| P16 | Tear staining | Postmortem (slaughter line) | aWISH, not peer-reviewed                  |
 | P17 | Noise level | Antemortem: waiting area | None reported |
 | P18 | Space availability (lairage) | Antemortem: waiting pens | None reported |
 | P19 | Body temperature | Antemortem per Cat.; On-farm / lairage | Pre-aWISH or vendor figures only |
@@ -104,7 +103,6 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 **Reported agreement with human scoring or a gold standard:**
 - Not stated.[^p1-chk]
 - D2.2: flow meters "could be used in the resting area at the slaughterhouse".[^d22-13]
-- **[unverified]**[^new]
 - D2.2 Ann. 2 marks WM1, Water Monitoring and HOBO MicroRX as not validated.[^a22p-p1]
 - D2.1 scores drinking behaviour at the slaughterhouse 0 for indicator validity.[^a21p-p1]
 
@@ -122,7 +120,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 - iDOL 65: "compared … with the manual weight … (Franchi et al., 2022) which the correlation was R>0.96 at both individual and pen levels"[^d22-32]
 - Others: not stated in the D2.2 text or Cat.[^p2-chk]
 - Vendor claim only: SmartCam "Up 97% of precision"[^cat-33]
-- **[unverified]**[^new] D2.2 Ann. 2 adds figures for ten more systems.[^a22p-p2] Eight are internal (vendor) validations. The annex marks all ten "not validated"; only iDOL 65 is marked validated.
+- D2.2 Ann. 2 adds figures for ten more systems.[^a22p-p2] Eight are internal (vendor) validations. The annex marks all ten "not validated"; only iDOL 65 is marked validated.
 	- internal: FarmSee "96-97%" vs "Manual weight (physical scale)"; Lemberg embedded vision 0.98; Pigxcel "± 2 kg"; Growth sensor 0.97; Weight-Detect "Average predictive errors <3%"; WeightCheck 0.985; eYeGrow 0.93; PigBrother 0.9791
 	- external: PigScale "3% deviation"; PigVision 0.941
 
@@ -158,7 +156,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 **TRL:**
 - 7 (est.)[^d22-19]
 - 7 for Weight-Detect as installed in Pilot 2, Batallé[^d16-9]
-- **[unverified]**[^new] 5 in D2.2 Ann. 2[^a22p-p2]. See Disagreement D13
+- 5 in D2.2 Ann. 2[^a22p-p2]. See Disagreement D13
 
 #### P4. Cough / respiratory disease
 
@@ -168,7 +166,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - D2.2 text, Cat.: not stated[^p4-chk]
-- **[unverified]**[^new] D2.2 Ann. 2: "good correlation (rs = 0.5, P < 0.001) between sensor and coughing", marked not validated[^a22p-p4]
+- D2.2 Ann. 2: "good correlation (rs = 0.5, P < 0.001) between sensor and coughing", marked not validated[^a22p-p4]
 - BSE-rev: SoundTalks "respiratory distress index … correlated (r = 0.5) with manually recorded coughing frequencies" (Pessoa et al., 2021)[^bse]
 
 **TRL:** Not stated[^chk-d22-cat]
@@ -183,7 +181,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - **Skin lesions: not stated.**[^p5-chk] Blömke et al. 2020 covers ears and tails only (see P6, P7).
-- **[unverified]**[^new] D2.2 Ann. 2 marks PigInspector skin lesions not validated.[^a22p-p5-8] D2.1 gives measurement validity "?" and indicator validity "?".[^a21p-p5-8]
+- D2.2 Ann. 2 marks PigInspector skin lesions not validated.[^a22p-p5-8] D2.1 gives measurement validity "?" and indicator validity "?".[^a21p-p5-8]
 
 **TRL:**
 - 4 for skin lesions (est.)[^d22-19]
@@ -203,7 +201,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **TRL:**
 - 9 (est.)[^d22-19] vs 5[^d16-9]. See Disagreement D1
-- **[unverified]**[^new] 5 in D2.2 Ann. 2;[^a22p-p5-8] 9 in D2.1, which scores measurement validity 0[^a21p-p5-8]
+- 5 in D2.2 Ann. 2;[^a22p-p5-8] 9 in D2.1, which scores measurement validity 0[^a21p-p5-8]
 
 #### P7. Tail lesions (carcass)
 
@@ -223,7 +221,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 - PigInspector tail lesions 9 (est.)
 - TailCam 6–7 (est.)[^d22-19]
 - PigInspector system 5[^d16-9]
-- **[unverified]**[^new] PigInspector tail lesions 5 in D2.2 Ann. 2;[^a22p-p5-8] 9 in D2.1, which scores measurement validity 0[^a21p-p5-8]
+- PigInspector tail lesions 5 in D2.2 Ann. 2;[^a22p-p5-8] 9 in D2.1, which scores measurement validity 0[^a21p-p5-8]
 
 #### P8. Tail length
 
@@ -246,7 +244,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **TRL:**
 - PigInspector tail length 3–4 (est.)[^d22-19]
-- **[unverified]**[^new] 3–4 in D2.2 Ann. 2, marked not validated;[^a22p-p5-8] 4 in D2.1[^a21p-p5-8]
+- 3–4 in D2.2 Ann. 2, marked not validated;[^a22p-p5-8] 4 in D2.1[^a21p-p5-8]
 
 #### P9. Lung (and liver) lesions
 
@@ -289,7 +287,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 	- no accuracy figure
 - BlinkAI, aWISH Final Event (slides, not peer-reviewed):[^fe-p10] could not read more than half of 3,765 pigs, and flagged 68 positives where human checks found 30
 - BSE-rev on this class: "None of them have been externally validated" (CET'Automatique/Wel2be, Genba CO₂ monitoring, Signs of life/Argus)[^bse]
-- **[unverified]**[^new] D2.1 lists one automated corneal-reflex method, a different device ("Spraying device + videocamera"): indicator validity 2, measurement validity "?", TRL 4[^a21p-p10]
+- D2.1 lists one automated corneal-reflex method, a different device ("Spraying device + videocamera"): indicator validity 2, measurement validity "?", TRL 4[^a21p-p10]
 
 **TRL:** 5[^d16-9-11]
 
@@ -307,7 +305,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **TRL:**
 - CLK Bleeding control 9 (est.)[^d22-19]
-- **[unverified]**[^new] 2–3 in D2.2 Ann. 2, marked not validated;[^a22p-p11] 9 in D2.1, validity "?"[^a21p-p11]. See Disagreement D13
+- 2–3 in D2.2 Ann. 2, marked not validated;[^a22p-p11] 9 in D2.1, validity "?"[^a21p-p11]. See Disagreement D13
 
 #### P12. Tail biting (behaviour)
 
@@ -317,7 +315,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - TailTech: "73.9% accuracy, 88.4% sensitivity, and 66.8% specificity in the automated detection of tail position" (D'Eath et al., 2018)[^d22-33]
-- TAIL (Dilepix): not stated in the D2.2 text. **[unverified]**[^new] D2.2 Ann. 2 marks it not validated[^a22p-p12]
+- TAIL (Dilepix): not stated in the D2.2 text. D2.2 Ann. 2 marks it not validated[^a22p-p12]
 
 **TRL:**
 - TAIL 6–7
@@ -332,7 +330,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - D2.2: SMARTBOW accelerometer (not in Cat.) "correlation of 82%" vs human labelling (Oczak et al., 2022)[^d22-32]
-- **[unverified]**[^new] D2.2 Ann. 2: eYeNamic (Fancom) 60.8 % accuracy vs "Human observations (labelling - active or inactive)", "39.2% error", "Designed for broilers"; Dilepix not validated[^a22p-p13]
+- D2.2 Ann. 2: eYeNamic (Fancom) 60.8 % accuracy vs "Human observations (labelling - active or inactive)", "39.2% error", "Designed for broilers"; Dilepix not validated[^a22p-p13]
 - BSE-rev, PEEK Analytics: "correlated well with human observations on pig posture (r = 0.77)" but "activity level (r = 0.35)"; a related study found "activity level (r = 0.90) and number of moving pigs (r = 0.94)" (Allueva Molina et al. 2023; Ko et al. 2023)[^bse]
 
 **TRL:** Dilepix 3–4 (est.)[^d22-19]
@@ -352,7 +350,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **TRL:**
 - 4 (est.)[^d22-19] vs 5, "STREMODO (TRL 5)"[^d16-9-11]. See Disagreement D2
-- **[unverified]**[^new] 4 in D2.1 ("STREMONDO®", indicator validity 2, measurement validity 1)[^a21p-p14]
+- 4 in D2.1 ("STREMONDO®", indicator validity 2, measurement validity 1)[^a21p-p14]
 
 #### P15. Handling management (human–animal interaction)
 
@@ -380,7 +378,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - **Sensor vs human: not stated** in D2.2 or Cat.[^p16-chk]
-- **[unverified]**[^new] First sensor figures, preliminary, from two 2026 ILVO conference abstracts:
+- First sensor figures, preliminary, from two 2026 ILVO conference abstracts:
 	- 1,000 pigs at two plants (Spain, Netherlands): "Dice score of 68% relative to expert annotations, with the full validation study still underway"[^verl-eaap]
 	- at "a commercial slaughterhouse" (two co-authors are from Selección Batallé), tracking mAP 0.95, but segmentation and classification "performance is lower (Dice = 0.71, F1 = 0.67), mainly due to image degradation caused by glass fogging and contamination"[^verl-ai4as]
 - Human-rater study (ISAE Benelux 2024 abstract):[^zen-tear]
@@ -423,7 +421,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 **Reported agreement with human scoring or a gold standard:**
 - FLIR One Pro LT: "compared the rectal temperature with the results of the camera helped, by the Otsu algorithm, … correlation of 0.774" (Küster et al., 2023)[^d22-32]
 - Degree2act (BSE-rev): "vulva region (r = 0.95, p < 0.001)" (Ramis et al. 2017)[^bse]
-- **[unverified]**[^new] D2.2 Ann. 2: FLIR E8-XT "± 0.8 ºF" vs rectal temperature ("FLIR E5 used in the paper"). The annex gives FLIR One Pro LT as "R2 = 0.774", where the D2.2 text says "correlation of 0.774"[^a22p-p19]
+- D2.2 Ann. 2: FLIR E8-XT "± 0.8 ºF" vs rectal temperature ("FLIR E5 used in the paper"). The annex gives FLIR One Pro LT as "R2 = 0.774", where the D2.2 text says "correlation of 0.774"[^a22p-p19]
 
 **TRL:** WUGGL One 9 (est.)[^d22-19]
 
@@ -508,11 +506,11 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - "correlation of up to 0.7 between the activity recorded and the gait score" (Van Hertem et al., 2018).[^d22-33] Catalogue: "externally validated (Hertem et al 2018 - 10.1016/j.biosystemseng.2018.07.002)"[^cat-129]
-- **[unverified]**[^new] D2.2 Ann. 3: "r: -0.74" against the "Bristol Gait score", marked validated[^a22b-b2]
+- D2.2 Ann. 3: "r: -0.74" against the "Bristol Gait score", marked validated[^a22b-b2]
 
 **TRL:**
 - Not stated in the D2.2 text or Cat.[^chk-d22-cat]
-- **[unverified]**[^new] D2.1 gives eYeNamic TRL 4 in one row and TRL 9 in another[^a21b-b2]
+- D2.1 gives eYeNamic TRL 4 in one row and TRL 9 in another[^a21b-b2]
 
 #### B3. Foot health on farm (FPD & hock burn prediction)
 
@@ -522,7 +520,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - D2.2: "the prediction was poor for foot pad lesions and hock burns" (Van Hertem et al., 2018).[^d22-33] The Catalogue nevertheless states "externally validated (Hertem et al 2018 - 10.1016/j.biosystemseng.2018.05.008)".[^cat-130] See Disagreement D7
-- **[unverified]**[^new] D2.2 Ann. 3 gives the figures, both marked not validated:[^a22b-b3]
+- D2.2 Ann. 3 gives the figures, both marked not validated:[^a22b-b3]
 	- foot pad lesions "r:-0.33" (Hertem et al 2019)
 	- hock burns "r:-0.35" (Hertem et al 2020)
 
@@ -536,7 +534,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - Catalogue: "Vocalisations recorded in a commercial flock correlates to the CO2 level and the humidity. The method has been externally validated (Ginovart-Panisello et al 2022 – doi: 10.3390/s20174732)".[^cat-132] No figure in the D2.2 text or Cat.[^chk-d22-cat]
-- **[unverified]**[^new] D2.2 Ann. 3 gives 0.58 against a "Carbon dioxide sensor" for the same paper (Ginovart-Panisello et al 2022), with a different microphone, the Superlux ECM999. It marks it validated, although 0.58 is below the annex's own "(r>0.7)" threshold[^a22b-b4]
+- D2.2 Ann. 3 gives 0.58 against a "Carbon dioxide sensor" for the same paper (Ginovart-Panisello et al 2022), with a different microphone, the Superlux ECM999. It marks it validated, although 0.58 is below the annex's own "(r>0.7)" threshold[^a22b-b4]
 
 **TRL:** Not stated
 
@@ -552,7 +550,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 **Reported agreement with human scoring or a gold standard:**
 - **Not stated.**[^b5-chk]
 - Comparable literature only: Zoom H4n distress-call algorithm "accuracy of 95%" (Mao et al., 2022)[^d22-33]
-- **[unverified]**[^new] D2.2 Ann. 3 marks the ALIS Chirpy sensor not validated[^a22b-b5]
+- D2.2 Ann. 3 marks the ALIS Chirpy sensor not validated[^a22b-b5]
 
 **TRL:** EBroilerTrack Sound 5[^d16-10]
 
@@ -586,7 +584,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - Not stated (D1.6 checked).
-- **[unverified]**[^new] The heat-stress model was validated against temperature and humidity readings from monitored trucks. This validates a fluid-dynamics model, not a sensor:[^cfd]
+- The heat-stress model was validated against temperature and humidity readings from monitored trucks. This validates a fluid-dynamics model, not a sensor:[^cfd]
 	- "12 trucks were monitored from departure to slaughterhouse", at "6 different locations across loaded broilers", every 5 minutes
 	- temperature: "RMSE = 1.95 °C", R² 0.88
 	- specific humidity: "RMSE = 1.63 g/m3", R² 0.72
@@ -634,11 +632,11 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 	- CLK changed the software after the study
 	- one author is a CLK employee
 - **Meyn** (pre-aWISH): "(r=0.54 and 0.59) … reached r=0.69 and 0.74" (Vanderhasselt et al.)[^d22-33]
-- **[unverified]**[^new] D2.2 Ann. 3 gives Meyn "r=0.68-0.72" and lists ChickenCheck without figures, as not validated (pre-dating PS-2026)[^a22b-b10]
+- D2.2 Ann. 3 gives Meyn "r=0.68-0.72" and lists ChickenCheck without figures, as not validated (pre-dating PS-2026)[^a22b-b10]
 
 **TRL:**
 - 9[^d16-10]
-- **[unverified]**[^new] 9 in D2.1, measurement validity 1[^a21b-b10]
+- 9 in D2.1, measurement validity 1[^a21b-b10]
 
 #### B11. Hock burn (carcass)
 
@@ -657,7 +655,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **TRL:**
 - 9[^d16-10]
-- **[unverified]**[^new] 9 in D2.1, measurement validity 1[^a21b-b10]
+- 9 in D2.1, measurement validity 1[^a21b-b10]
 
 #### B12. Catch damage (haematomas, broken wings/legs; bruises, fractures)
 
@@ -667,12 +665,12 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - **Not stated.**[^b12-chk]
-- **[unverified]**[^new] A 2026 systematic review by aWISH authors found that "Only 1 of the 26 included studies (3.8%) used automated image analysis to assess injuries" (Langkabel et al. 2015, a camera after plucking). It does not mention ChickenCheck.[^sztand]
-- **[unverified]**[^new] D2.1 lists wing breakages and haematomas on wings and upper legs by image analysis, "Suggested by aWISH participant", measurement validity "?"[^a21b-b12]
+- A 2026 systematic review by aWISH authors found that "Only 1 of the 26 included studies (3.8%) used automated image analysis to assess injuries" (Langkabel et al. 2015, a camera after plucking). It does not mention ChickenCheck.[^sztand]
+- D2.1 lists wing breakages and haematomas on wings and upper legs by image analysis, "Suggested by aWISH participant", measurement validity "?"[^a21b-b12]
 
 **TRL:**
 - 7[^d16-10]
-- **[unverified]**[^new] 4 in D2.1[^a21b-b12]
+- 4 in D2.1[^a21b-b12]
 
 #### B13. Scratches (back)
 
@@ -684,7 +682,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - **Not stated.**[^b13-chk]
-- **[unverified]**[^new] D2.1 lists "Scratches on the back" by image analysis, "Suggested by aWISH participant", measurement validity "?", no TRL[^a21b-b13]
+- D2.1 lists "Scratches on the back" by image analysis, "Suggested by aWISH participant", measurement validity "?", no TRL[^a21b-b13]
 
 **TRL:** 4[^d16-10]
 
@@ -707,7 +705,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 **Reported agreement with human scoring or a gold standard:**
 - HD-B-1001: "correctly classified in 94% of the cases" (Liu et al., 2020)
 - SOMO sneezing: "precision of 88%" with "51 chickens" (Carpentier et al., 2019)[^d22-33-34]
-- **[unverified]**[^new] D2.2 Ann. 3 gives SOMO sneezing as accuracy 0.58, sensitivity 0.67, specificity 0.88[^a22b-b15]
+- D2.2 Ann. 3 gives SOMO sneezing as accuracy 0.58, sensitivity 0.67, specificity 0.88[^a22b-b15]
 
 **TRL:**
 - HD-B-1001 6
@@ -722,7 +720,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 
 **Reported agreement with human scoring or a gold standard:**
 - "compared the results with those obtained by loggers implanted in the body cavity … the difference was only ±0.27 C" (Bloch et al., 2020)[^d22-33]
-- **[unverified]**[^new] D2.2 Ann. 3: "r=0.74" against "Surgically implanted temp loggers"[^a22b-b16]
+- D2.2 Ann. 3: "r=0.74" against "Surgically implanted temp loggers"[^a22b-b16]
 
 **TRL:** Not stated
 
@@ -731,7 +729,7 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 - 38 rows: 22 pig, 16 broiler.
 - 22 rows have at least one agreement or validation figure attached to the named sensor: P2, P3, P4, P6, P7, P8, P9, P11, P12, P13, P14, P19, P22, B1, B2, B3, B9, B10, B11, B14, B15, B16.
 	- Of these, P3, P9, B10 and B11 are aWISH-period results.
-	- P16 has human-rater figures and preliminary sensor figures (the latter [unverified]).
+	- P16 has human-rater figures and preliminary sensor figures.
 - 16 rows are "not stated" for agreement. 
 - P9 Lesion-Detect (Banhazi et al. 2026) is the one pig slaughterhouse sensor row with a peer-reviewed aWISH-period validation.
 
@@ -757,16 +755,16 @@ aWISH's reports are called deliverables and numbered D*x.y*: *x* is the work pac
 | The aWISH project: Automated animal welfare monitoring for broilers and pigs at the slaughterhouse                                                  | Rodenburg et al.                                                                                                                                                                                                 | Measuring Behavior 2024                       | 2024             | 10.6084/m9.figshare.25897855                     |                                                                                                                                                                                                                                                                   |
 | Weight-Detect instrument predicted impending respiratory infection … ; Enviro-Detect instrument …                                                   | Banhazi et al.                                                                                                                                                                                                   | ISAH & SEAOHUN Conf. 2024                     | 2024             | 10.5281/zenodo.17628730; 10.5281/zenodo.17629216 | Same Weight-Detect study as P3; Enviro-Detect barn readings (P21)                                                                                                                                                                                                 |
 | Guideline(s) to validate sensor output of animal-based measurements                                                                                 | Maselyne et al.; Llonch et al.                                                                                                                                                                                   | EAAP 2024; WAFL 2024                          | 2024             | 10.5281/zenodo.13969485; 10.5281/zenodo.13991423 | Method guidance, not indicator results                                                                                                                                                                                                                            |
-| Validation of a computer vision model for automated tear staining assessment in pigs                                                                | Verlinde et al.                                                                                                                                                                                                  | EAAP 2026                                     | 2026             | 10.5281/zenodo.23688694                          | **[unverified]** Preliminary sensor figures (P16)                                                                                                                                                                                                                 |
-| Automated welfare monitoring through tear staining assessment in pigs at slaughter                                                                  | Verlinde, Ramon-Perez, Reixach, Gol, Llonch Obiols, Maselyne, Verwaeren                                                                                                                                          | AI4AS 2026                                    | 2026             | 10.5281/zenodo.23688353                          | **[unverified]** Preliminary sensor figures at one commercial slaughterhouse (P16)                                                                                                                                                                                |
-| Catch damage in broiler chickens: a systematic review of injury assessment methods and their limitations                                            | Sztandarski, Marchewka, Jaszczyk, Solka, Horbańczuk, Riber, Tuyttens, Rodenburg                                                                                                                                  | Poultry Science 105:107825                    | 2026             | 10.5281/zenodo.23694494 (Zenodo copy)            | **[unverified]** No validation of ChickenCheck Catch Damage (B12). Acknowledges aWISH                                                                                                                                                                             |
-| Improving Broiler Transport Efficiency Using CFD: Heat Stress Analysis and Mitigation Measures                                                      | Guyot, Galliot, Roux, Creach                                                                                                                                                                                     | EAAP 2025, Innsbruck                          | 2025             | 10.5281/zenodo.17423125                          | **[unverified]** Heat-stress model validated against 12 monitored trucks; temperature RMSE 1.95 °C (B8). The record holds the slide deck                                                                                                                          |
+| Validation of a computer vision model for automated tear staining assessment in pigs                                                                | Verlinde et al.                                                                                                                                                                                                  | EAAP 2026                                     | 2026             | 10.5281/zenodo.23688694                          | Preliminary sensor figures (P16)                                                                                                                                                                                                                                  |
+| Automated welfare monitoring through tear staining assessment in pigs at slaughter                                                                  | Verlinde, Ramon-Perez, Reixach, Gol, Llonch Obiols, Maselyne, Verwaeren                                                                                                                                          | AI4AS 2026                                    | 2026             | 10.5281/zenodo.23688353                          | Preliminary sensor figures at one commercial slaughterhouse (P16)                                                                                                                                                                                                 |
+| Catch damage in broiler chickens: a systematic review of injury assessment methods and their limitations                                            | Sztandarski, Marchewka, Jaszczyk, Solka, Horbańczuk, Riber, Tuyttens, Rodenburg                                                                                                                                  | Poultry Science 105:107825                    | 2026             | 10.5281/zenodo.23694494 (Zenodo copy)            | No validation of ChickenCheck Catch Damage (B12). Acknowledges aWISH                                                                                                                                                                                              |
+| Improving Broiler Transport Efficiency Using CFD: Heat Stress Analysis and Mitigation Measures                                                      | Guyot, Galliot, Roux, Creach                                                                                                                                                                                     | EAAP 2025, Innsbruck                          | 2025             | 10.5281/zenodo.17423125                          | Heat-stress model validated against 12 monitored trucks; temperature RMSE 1.95 °C (B8). The record holds the slide deck                                                                                                                                           |
 
 Listing sources:
 
 - the project website's journal and conference pages, https://www.awish-project.eu/journal-papers/ and https://www.awish-project.eu/conference-papers/ (opened 7 Oct 2026)
 - the CORDIS listing, pp.3–7 ("Last update: 26 November 2025")
-- the last four rows: a Zenodo search for grant 101060818 on 22 Nov 2026 (21 records) and the repository's 2 Nov sweep. On 7 Oct, Zenodo refused all searches.
+- the last four rows: a Zenodo search for grant 101060818 on 22 Nov 2026 (21 records) and the repository's 2 Nov sweep.
 
 ---
 
@@ -777,14 +775,14 @@ Listing sources:
 	- No agreement figure in D2.1, D2.2, the Catalogue, D1.2, D1.6 or D1.8.
 	- Beyond pre-aWISH literature figures (Blömke 2020; Schön 2004), only the unreviewed Final Event slides give aWISH figures, for PigInspector tail length (P8) and BlinkAI (P10).
 	- **Coming:** Noémie Van Noten (ILVO) has confirmed that the pig validation statistics will be published.
-	- **[unverified]** Three pig validation papers were submitted or under review on 8 Oct 2026, per the Meat Industry Event slides:[^mie]
-		- PigInspector tail length in Austria (Pfeiffer et al., submitted)
+	- Three pig validation papers were submitted or under review on 8 Oct 2026, per the Meat Industry Event slides:[^mie]
+		- tail length in Austria (Pfeiffer et al., submitted)
 		- tail lesions and tail length classifier at Batallé, Spain (Ramon-Pérez et al., "submitted, under review")
 		- automated corneal-reflex tracking for stunning (Ramon-Pérez et al., "under review")
 	- A web search on 22 Nov 2026 found none of the three published yet.
-	- Tear staining has preliminary conference figures (P16, [unverified]).
+	- Tear staining has preliminary conference figures (P16).
 2. **aWISH pilot statistics for broiler sensors other than ChickenCheck footpad and hock burn.** Catch Damage, Scratch, WEL2BE broiler stunning, EBroilerTrack Sound and Image, and the transport sensors: not stated anywhere read. Nothing online as of 22 Nov 2026.
-3. **Catch-damage and scratch rows (B12, B13) have no literature validation at all.** For catch damage, the 2026 systematic review confirms this (B12, [unverified]).
+3. **Catch-damage and scratch rows (B12, B13) have no literature validation at all.** For catch damage, the 2026 systematic review confirms this (B12).
 4. **TRL is missing for** (D2.2 Ann. 2 gives TRLs only for prototypes; Ann. 3 has no TRL column):
 	- all third-party commercial devices in the Catalogue
 	- AI4Animals
@@ -842,7 +840,7 @@ Listing sources:
 	- Executive summary: "Seven pig welfare assessment products are considered validated, three already on the market and three still in development" (p.7). Table 16 (p.35) lists 8 rows: 3 "On market" and 5 "Prototype".
 	- Conclusions (p.35) state "107 commercial sensors and 23 prototypes" for pigs, vs "88 … 16" (pp.7, 12).
 - **D11. Poultry Science 2026 author list.** The journal record includes "M.W.E. Manet". The SciFAW Centenary conference version of the same title (research-portal.uu.nl "…-2" record) omits Manet, and the DSpace copy spells "Tuyttels".
-- **D13. TRLs within D2.2, and between D2.2 and D2.1.** **[unverified]**[^new]
+- **D13. TRLs within D2.2, and between D2.2 and D2.1.**
 	- D2.2's printed Table 6 and its embedded Annex 2 give different TRLs for the same systems:[^a22p-trl]
 		- PigInspector ear and tail lesions: 9 in Table 6, 5 in Annex 2. The annex agrees with D1.6.
 		- Weight-Detect: 7 in Table 6, 5 in Annex 2.
@@ -852,8 +850,6 @@ Listing sources:
 - **D12. BroilerZoom.** Catalogue p.112: "externally validated". D2.2 p.33 reports "average relative mean error of 8%", with "errors … generally larger in the end of the rearing period": no R or accuracy against the D2.2 criterion.
 
 <!-- Footnotes. GitHub and Obsidian both render these as numbered notes at the end of the page, in order of first use. -->
-
-[^new]: Added 22 Nov 2026 from a source already in the repository or opened that day. Not yet checked in the verification log (`verification/verification-log-A-B.md`).
 
 [^bse]: BSE-rev: Ramon-Perez et al. 2025, *Biosystems Engineering* 259:104286, DOI 10.1016/j.biosystemseng.2025.104286. All its figures are from cited third-party, pre-aWISH studies.
 [^bse-4]: BSE-rev, p.4.
