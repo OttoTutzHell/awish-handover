@@ -8,7 +8,7 @@ Written by Otto Tutzauer Hellström in the Sentient Futures Project Incubator 20
 
 Everything submitted to the Sentient Futures Project Incubator is in this repository or linked from this list.
 
-1. **Founder brief**, the main document: [read it online](https://ottotutzhell.github.io/awish-handover/founder-brief.html), or open [`founder-brief.html`](founder-brief.html) after downloading. Also at [claude.ai](https://claude.ai/artifact/CqzYnWvav9TSY4JYa98AFU). What aWISH left behind, which of its technologies are most promising, what a $1M programme around each of the top three would avert per dollar, and the two forms a successor could take.
+1. **Founder brief**, the main document: [read it online](https://ottotutzhell.github.io/awish-handover/founder-brief.html), or open [`founder-brief.html`](founder-brief.html) after downloading. Also at [claude.ai](https://claude.ai/artifact/G98t4YrRQGhpyGKidiHHhN). What aWISH left behind, which of its technologies are most promising, what a $1M programme around each of the top three would avert per dollar, and the two forms a successor could take.
 2. **Short cost-effectiveness workbook**: [`models/aWISH CEA, short version (central values).xlsx`](models/), also as a [Google Sheet](https://docs.google.com/spreadsheets/d/1-Cx6y7wdWo0mXg12MKSzaw0HG6ift-OizY8DP3UPelM/edit). The step table in section 4 of the brief, with live formulas.
 3. **Handover pack A**, what has been validated: [`handover-pack/A-what-validated.md`](handover-pack/A-what-validated.md).
 4. **Handover pack B**, the six pilot plants: [`handover-pack/B-per-pilot-sheet.md`](handover-pack/B-per-pilot-sheet.md).
